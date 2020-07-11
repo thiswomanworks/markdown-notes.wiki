@@ -11,7 +11,7 @@ Thanks for checking it out!
 
 Before diving into the recipe ingredients, here's a bit of background about my mom's potato salad. Although from eastern NC, her recipe is remarkably similar to a Romanian recipe for "Saleta de Boeuf".  This recipe, made without meat, contains eggs, and it's definitely not vegan. You'll find that there might be a secret ingredient or two in the "mix." 
 
-Let's break out the 
+Let's get started!
 
 * Before you begin
 * Ingredients
