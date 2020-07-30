@@ -1,12 +1,12 @@
-= Patsy R. Kravitz +	 
+Patsy R. Kravitz   +	 
 2132 Treverton Place, Raleigh NC 27609 +
 919.830.4805
 
-
+mailto:kravitzpatsy@gmail.com + 
 http://www.linkedin.com/in/thiswomanworks +	
-mailto:kravitzpatsy@gmail.com 
 
-.Seeking a technical writer content developer role with Red Hat
+
+I am seeking a technical writer role with Red Hat
 
 I am an award-winning content developer who applies design-thinking and structured instructional design methods within agile and classical application environments to create engaging, user-focused technical, instructional and marketing content. 
 
@@ -14,14 +14,15 @@ I am an award-winning content developer who applies design-thinking and structur
 •	5+ years of instructional design experience 
 •	5+ years of knowledge base management experience
 •	5+ years of in-person and blended learning training experience 
-•	Society for Technical Communications award winner and volunteer judge and lead judge.
-Skills
+•	Society for Technical Communications award winner and volunteer judge and lead judge +
+
+= Skills
 Instructional design * Technical documentation * Content strategy * Content architecture * Software documentation *Application testing * Social media communications * Marketing communications * Editing * WordPress * Image editing * GIF creation * PDF creation * Ongoing learner* 
 Tools
 WordPress * SnagIt * WalkMe * Robohelp * Moodle * Box * Dropbox * SharePoint *Adobe Acrobat * Adobe Articulate (refreshing) * Camtasia * Microsoft Word * Microsoft PowerPoint *Adobe FrameMaker * Microsoft Excel * GitHub * Trello * Jira * Slack * WebEx * Zoom *FileZilla* VMWare * Prior Cobol and DB2 experience *SEO exposure * Marketo training *Dreamweaver (refreshing)
 In training for Adobe Photoshop, InDesign, PremierPro and additional tools 
 
-Professional Experience
+= Professional Experience
 
 IBM, Research Triangle Park, North Carolina	March 2010 - July 2020
 Sales Enablement Content developer	    2015 - 2020
@@ -63,8 +64,8 @@ Technical Writer/ Senior Support Analyst/Trainer					July 1996 - January 2003
 •	Recipient of an Itron "Night on the Town" award for client service.
 
 
-Education      				Bachelor of Arts (BA), Accounting, NC Wesleyan College. Rocky Mount, NC
-Certifications 
+= Education      				Bachelor of Arts (BA), Accounting, NC Wesleyan College. Rocky Mount, NC
+==Certifications 
 •	Write Effective Learning Objectives | LinkedIn | November 2016  
 •	Getting Things Done | LinkedIn | January 2017 
 •	IBM Enterprise Design Thinking Practitioner | June 2017
