@@ -1,14 +1,16 @@
-Patsy R. Kravitz   +	 
-2132 Treverton Place, Raleigh NC 27609 +
-919.830.4805
+= Patsy R. Kravitz 
 
-mailto:kravitzpatsy@gmail.com + 
+'''
+	 
+[left]#2132 Treverton Place, Raleigh NC 27609#[right#]919.830.4805
+
+mailto:kravitzpatsy@gmail.com[kravitzpatsy@gmail.com] +
 http://www.linkedin.com/in/thiswomanworks +	
 
 
-I am seeking a technical writer role with Red Hat
+I am seeking a technical writing role with Red Hat. +
 
-I am an award-winning content developer who applies design-thinking and structured instructional design methods within agile and classical application environments to create engaging, user-focused technical, instructional and marketing content. 
+I am an award-winning content developer who applies design-thinking and structured instructional design methods within agile and classical application environments to create engaging, user-focused technical, instructional and marketing content. I bring the mind of a learner and the following experience: +
 
 •	10+ years of general technical, marketing (including ghostwriting), and editing experience using a multitude of tools. 
 •	5+ years of instructional design experience 
@@ -16,56 +18,58 @@ I am an award-winning content developer who applies design-thinking and structur
 •	5+ years of in-person and blended learning training experience 
 •	Society for Technical Communications award winner and volunteer judge and lead judge +
 
-= Skills
+== Skills
 Instructional design * Technical documentation * Content strategy * Content architecture * Software documentation *Application testing * Social media communications * Marketing communications * Editing * WordPress * Image editing * GIF creation * PDF creation * Ongoing learner* 
 Tools
 WordPress * SnagIt * WalkMe * Robohelp * Moodle * Box * Dropbox * SharePoint *Adobe Acrobat * Adobe Articulate (refreshing) * Camtasia * Microsoft Word * Microsoft PowerPoint *Adobe FrameMaker * Microsoft Excel * GitHub * Trello * Jira * Slack * WebEx * Zoom *FileZilla* VMWare * Prior Cobol and DB2 experience *SEO exposure * Marketo training *Dreamweaver (refreshing)
 In training for Adobe Photoshop, InDesign, PremierPro and additional tools 
 
-= Professional Experience
+== Professional Experience
 
-IBM, Research Triangle Park, North Carolina	March 2010 - July 2020
-Sales Enablement Content developer	    2015 - 2020
+*IBM*, Research Triangle Park, North Carolina  + March 2010 - July 2020 +
+*Sales Enablement Content developer	    2015 - 2020* +
 Contracted to IBM via Alliance of Professionals and Consultants, Inc. as a content developer, architecting and maintaining delivering conceptual, task-based, and troubleshooting knowledge base content (peak content of 225 articles) for an agile digital sales transformation. This work supported 7500+ IBM sellers (8500+ recently), improving their digital prospecting efforts by using IBM's Cognitive Sales Advisor (CSA), a cognitive internal CRM tool. CSA, featured in The Harvard Business Review, consolidated 150+ separate internal prospecting tools into one platform. A group of IBM sellers recently used CSA in a contest to identify more than $25 million in opportunities.
 •	Supported aggressive weekly and bi-weekly agile releases. Performed Dev and UAT testing to identify and report bugs. Developed KB templates in conjunction with assigned designer.
-•	Assisted with maintaining WordPress pages. Developed FAQs Created blog release announcement entries, FAQs, and more. Researched bug fixes in GitHub/ZenHub and Jira for published release-related fix log content. Participated in a WalkMe trial as a content developer. 
+•	Assisted with maintaining WordPress pages. Developed FAQs Created blog release announcement entries, FAQs, and more. Researched bug fixes in GitHub/ZenHub and Jira for published release-related fixed log content. Participated in a WalkMe trial as a content developer. 
 •	Assisted with virtual user sessions and onsite seller training at three IBM US sales centers and trained users in Bangalore. Visited the IBM Dublin site and observed seller behavior.  Supported sellers directly when contacted. 
 •	Served as the alternate meeting host for the Agile Program Manager's product owner sessions. 
 •	Achieved the IBM Digital Learning platform badge (internal certification) by creating a course that focused on tasks related to a subset of one CSA module. Ongoing contributor to the IBM Style Guide and IBM Word Usage database.	
 
 
-Content developer									January 2011 - 2015
-•	Developed and edited of technical marketing-related IBM deliverables such as print-content, web pages, specification documents, emails, tweets and others. Ghostwriter for thought leadership papers. 
+*Content developer									January 2011 - 2015* +
+•	Developed and edited of technical marketing-related IBM deliverables including print-content, web pages, specification documents, emails, tweets and others. Ghostwriter for thought leadership papers. 
 •	Entrusted as the sole writer/editor for IBM Training emails delivered to a worldwide audience of one million plus recipients. 
 
-Project manager / Instructional designer			      				March 2010 
+*Project manager / Instructional designer			      				March 2010 - January 2011* +
 •	Project management and instructional design for IBM training courses for the former IBM Lotus and IBM WebSphere brand. 
 
-TimelyText, Inc.  Raleigh, NC 							December 2009 - June 2010
+*TimelyText, Inc.  Raleigh, NC 							December 2009 - June 2010* +
 Consultant									
 •	Scenario-based Instructional design of workplace compliance modules and process change tracking.
 
-Global Knowledge via Apex Systems						February 2009 - February 2010
+*Global Knowledge via Apex Systems						February 2009 - February 2010* +
 Information Developer / Instructional Design				
 •	Developed included course architecture for a national firm specializing in high-level government work and entrusted with highly confidential onsite documentation, course design and training.
 
-Resolvit 									September 2008 - December 2008
++ Resolvit 									September 2008 - December 2008+ 
 Instructional Designer 									
-•	Developed engaging, accurate learning activities (Blackboard LMS) for networking and storage activities that enabled a storage company's learners to translate storage knowledge into beneficial skills.
+•	Developed engaging, accurate learning activities (Blackboard LMS) for networking and storage activities that enabled a storage company's learners to translate storage knowledge into beneficial skills.+
 
-Instructional Designer / writer
++Instructional Designer / Writer
 IBM via multiple contracting firms						July 2003 – September 2008
-•	Assigned as the ISD to multiple teams that created award winning technical training and technical marketing modules.  Built work-embedded eLearning and external public-facing technical marketing based on the ADDIE model, created the HLD, LLD, storyboards. Led stakeholder reviews. Wrote and edited white papers, specification documents, embedded PDF documents, Lotus Notes newsletters, IBM.com marketing web copy, and more.
+•	Assigned as the ISD to multiple teams that created award-winning technical training and technical marketing modules.  Built work-embedded eLearning and external public-facing technical marketing based on the ADDIE model, created the HLD, LLD, storyboards. Led stakeholder reviews. Wrote and edited white papers, specification documents, embedded PDF documents, Lotus Notes newsletters, IBM.com marketing web copy, and more.
 
 Itron, Inc.
 Technical Writer/ Senior Support Analyst/Trainer					July 1996 - January 2003
-•	Contributed to and applied corporate style guide, standards and templates to produce complex page and field-level online help (Robohelp), user guides, operations manuals, system administration guides, tech notes, client customized supplements, troubleshooting documents (Adobe FrameMaker and Microsoft Word) and more. 
+•	Contributed to and applied corporate style guide standards and templates to produce complex page and field-level online help (Robohelp), user guides, operations manuals, system administration guides, tech notes, client customized supplements, troubleshooting documents (Adobe FrameMaker and Microsoft Word) and more. 
 •	Onsite demos, training, and consulting for Itron's enterprise commercial and industrial produce MV-90 and related applications. Conceptual info, workflows, troubleshooting, and best practice content for installation, system configuration, database configurations, data communications and retrieval, analysis, export (flat file and ODBC) and data recovery. Training reviews available. Procured client enhancement requests exceeding 100K.
 •	Recipient of an Itron "Night on the Town" award for client service.
 
 
-= Education      				Bachelor of Arts (BA), Accounting, NC Wesleyan College. Rocky Mount, NC
-==Certifications 
+== Education +     				
+Bachelor of Arts (BA), Accounting, NC Wesleyan College. Rocky Mount, NC +
+
+=== Certifications 
 •	Write Effective Learning Objectives | LinkedIn | November 2016  
 •	Getting Things Done | LinkedIn | January 2017 
 •	IBM Enterprise Design Thinking Practitioner | June 2017
